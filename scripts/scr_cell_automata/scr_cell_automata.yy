@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"scr_cell_automata",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"scr_cell_automata",
+  "parent":{
+    "name":"proc_gen_test",
+    "path":"proc_gen_test.yyp",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}
